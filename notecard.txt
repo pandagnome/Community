@@ -1,0 +1,143 @@
+# MANY+1 NOTECARD
+# ---------------------------------------------------------------
+# HOW TO USE
+#  1. Open this file in Notepad (or any text editor) and change it.
+#  2. Save it and upload it over the old one. Keep the name: notecard.txt
+#  3. The website reads it when the page opens or when Update is pressed.
+#
+# RULES
+#  - Lines starting with # are notes for you. The website ignores them.
+#  - Every item is ONE line: main text first, then extra details after |
+#    marks, each written as  label: value
+#  - To remove something, delete its line. Finished events drop off by themselves.
+#  - Info, Did you know and Guide are plain lines, one point per line.
+#
+# LABELS
+#  where: venue      when: 2026-12-05 10:00 to 12:30  (or 05/12/2026 2:30pm to 4pm)
+#  reach: Local, Area, Country, Global or Remote      town: Wokingham, UK
+#  spaces: 8         status: Cancelled, Full, Moved, Paused, Active
+#  note: extra line  type: Project, Event or Idea      how: In person, Remote or Both
+#  cost: Free | Paid £1 per hour | Skill exchange cooking for DIY help | Volunteering free lunch (shows a (Free), (Paid), (Skill exchange) or (Volunteering) label)
+#  type: Need | Offer | Event | Project | Idea (a label to show what it is)
+#  Times are shown as written. For a remote event across countries, give the time zone in note:
+#  updated: 2026-12-01 (the date you last checked it; shows "Checked 1 Dec" and, after 90 days, "Not checked lately")
+#  confirmed: yes (only when the organiser has told you the details are right)
+#  join: yes (adds a Join button)      milestone: next step (Progress tracker)
+#  contact: name, email or phone (Vision and Active items)   link: https://...
+#  FAQ: Question | answer: the reply.   Featured: when: date of the feature. Newest week shows first, older ones follow.
+#  DATES: write day first (05/12/2026 or 05.12.2026) or, safest of all, 2026-12-05. Times can be 14:30 or 2:30pm.
+#  PHONES: any format works, with the country code first for international: +44 1632 960123
+#  The Local/Area/Country/Global/Remote buttons only appear once your items use two or more different reach values.
+# ---------------------------------------------------------------
+
+[Site]
+place: Example Town, UK
+
+[Info]
+# How it started, what it aims for, and why. Replace with your own words.
+MANY+1 began as an idea to give every community a free, fast and simple place to find each other, share skills and make good things happen.
+It was started by Pandagnome, who looks after this page and answers for what appears on it. Questions or worries? hello@mnyplus1.org
+We stay independent in identity, and collaborate with others from time to time when everyone involved agrees.
+Our aim is to share opportunities, information, activities and resources, making as much as possible freely accessible to everyone.
+Where charges do apply, these will aim to remain affordable, helping ensure that activities and initiatives can continue sustainably.
+The notice board is maintained voluntarily. Any donations, however small, are gratefully received and can help towards its upkeep and future development. Alternatively, you may wish to contribute directly towards a particular project or community initiative.
+No pressure, no obligation. Just an opportunity to support something that benefits the community.
+
+[Languages]
+# Short welcome lines. Format:  Name in that language [code]: text
+# Keep English first and keep the others saying the same thing, so helpers can match them.
+# Please have a fluent speaker check each one before launch.
+English [en]: MANY+1 is a free community noticeboard. To join in or ask a question, email hello@mnyplus1.org.
+中文 [zh]: MANY+1 是一个免费的社区公告板。如需参与或咨询，请发送电子邮件至 hello@mnyplus1.org。
+हिन्दी [hi]: MANY+1 एक मुफ़्त सामुदायिक सूचना-पट है। जुड़ने या कुछ पूछने के लिए hello@mnyplus1.org पर ईमेल करें।
+Español [es]: MANY+1 es un tablón comunitario gratuito. Para participar o preguntar, escribe a hello@mnyplus1.org.
+Français [fr]: MANY+1 est un tableau d'affichage communautaire gratuit. Pour participer ou poser une question, écrivez à hello@mnyplus1.org.
+العربية [ar]: MANY+1 لوحة إعلانات مجتمعية مجانية. للمشاركة أو للاستفسار، راسلونا على hello@mnyplus1.org
+বাংলা [bn]: MANY+1 একটি বিনামূল্যের কমিউনিটি নোটিশবোর্ড। অংশ নিতে বা কিছু জানতে hello@mnyplus1.org ঠিকানায় ইমেইল করুন।
+Português [pt]: MANY+1 é um mural comunitário gratuito. Para participar ou perguntar, escreva para hello@mnyplus1.org.
+Русский [ru]: MANY+1 — бесплатная общественная доска объявлений. Чтобы присоединиться или задать вопрос, напишите на hello@mnyplus1.org.
+اردو [ur]: MANY+1 ایک مفت کمیونٹی نوٹس بورڈ ہے۔ شامل ہونے یا کچھ پوچھنے کے لیے hello@mnyplus1.org پر ای میل کریں۔
+
+[FAQ]
+# Question | answer: short reply. Delete the whole [FAQ] section to hide the box.
+Is it free? | answer: The notice board is free to use, with no accounts or adverts. Each activity shows (Free), (Paid) with the amount, (Skill exchange) or (Volunteering), so you know before you go.
+How is the notice board paid for? | answer: It is run by volunteers. Donations, however small, are gratefully received, or you can support a project directly. No pressure, no obligation.
+Is there a simpler view? | answer: Yes. Press Simple view near the top. It shows one column, stops boxes scrolling inside the page, and removes coloured labels. Press Normal view to go back.
+Is this site accessible? | answer: We designed it to be, with a Simple view, a high-contrast dark mode and large buttons, but we cannot promise it works for everyone. If something is hard to use, tell us (see Connection) and we will try to fix it.
+Do I need an account or an app? | answer: No. Just open this page. There is nothing to install.
+How do I join something? | answer: Press Join in on the item, or contact the organiser listed. Finished activities drop off by themselves.
+How do I share an idea or a worry? | answer: Press Join in on the Vision board or Share feedback. We aim to reply within 24 to 48 hours.
+I have no phone or internet. What can I do? | answer: Ask for a printed copy or a phone call, or ask a friend or buddy to help. See Connection.
+Who runs this? | answer: It was started by Pandagnome and is looked after by volunteers. Everything listed is shared by other people, so please read our policy.
+Is my information kept? | answer: Only what you choose to send, and only as long as needed. Ask us at any time to remove it.
+
+[Did you know]
+This whole page is smaller than a typical photo, so it loads quickly on slow connections.
+Anyone can start an idea on the Vision board. You do not need to be an expert.
+
+[Guide]
+Look for the label on each activity: (Free) costs nothing. (Paid) shows the amount, such as £1 per hour. (Skill exchange) means you give a skill in return, with the time, place and date shown. (Volunteering) means you help in some way, such as chatting and guiding people in the hall, and some offer free or cheaper food.
+Be kind and welcoming. Everyone starts somewhere.
+Meet in public places and tell someone where you are going.
+Keep personal details private. Never share bank details.
+If something feels wrong, leave and tell an organiser.
+If anyone is in immediate danger, call your local emergency number first. Then tell an organiser. Concerns about a listing or a person can be raised through Public feedback or by email, and organisers can mark or remove a listing while it is looked into.
+
+[Featured]
+# name | for: what they did | when: date it was featured (weekly)
+Brakenhale School | for: Lending the sports hall every Sunday | when: 2026-11-25
+Sam and Priya | for: Built the first street swap shelf | when: 2026-11-18
+The Tuesday Knitters | for: Hats and scarves for the winter fair | when: 2026-11-11
+Amir | for: Fixed 23 bikes and counting | when: 2026-11-04
+
+[Progress]
+# project | 50% | status: Active | milestone: next step
+Tree house | 50% | status: Active | milestone: Frame built, roof next
+Playground | 25% | status: Paused | milestone: Waiting on funding
+Dance hall | 85% | status: Active | milestone: Floor sanded
+Winter fair | 70% | status: Active | milestone: Stalls booked
+Mural wall | 10% | status: Cancelled | milestone: Wall no longer available
+
+[Feedback]
+# Suggestion or concern | type: Idea or Concern | status: Open
+More seating at the park gate | type: Idea | status: Open | note: Somewhere to rest during litter picks
+Path by the school is icy early on | type: Concern | status: Open | note: Passed to the school
+Add a quiet hour to the craft afternoon | type: Idea | status: Open
+
+[Vision]
+# Ideas and dreams being shaped. Not happening yet
+Basketball every Sunday | type: Event | how: In person | reach: Local | where: Brakenhale School | join: yes | contact: jordan@example.org | note: All welcome, any level
+Community tree house | type: Project | how: Both | reach: Local | town: Example Town, UK | where: Field behind the school | join: yes | contact: 01632 960234 | note: Looking for carpenters, painters and designers
+Skills online evenings | type: Event | how: Remote | reach: Remote | when: 2026-12-03 19:00 to 20:00 | join: yes | contact: mei@example.org | note: Video call. Join from your phone.
+Street swap shelf | type: Idea | how: In person | reach: Local | town: Example Town, UK | updated: 2026-08-01 | note: Where should it go? Share your thoughts
+Spare meeting room | type: Offer | how: In person | reach: Local | town: Example Town, UK | where: Community hall | cost: Free | join: yes | contact: hello@example.org | updated: 2026-12-01 | confirmed: yes | note: Free on weekday mornings
+Gardening tools needed | type: Need | how: In person | reach: Local | town: Example Town, UK | join: yes | contact: hello@example.org | updated: 2026-12-01 | note: Spades, forks and gloves for the community garden
+Good news swap | type: Idea | how: Remote | reach: Global | join: yes | note: Share one good-news story from your community
+Warm clothes drive | type: Project | how: Both | reach: Country | town: UK | join: yes | note: Communities across the country collecting for winter
+
+[Active]
+# Happening now and coming up
+Craft and chat afternoon | cost: Free | reach: Local | town: Example Town, UK | where: Community hall | when: 2026-12-07 11:30 to 23:59 | spaces: 8 | note: Drop in any time. Tea provided.
+Street litter pick | cost: Volunteering, bags and refreshments provided | reach: Local | town: Example Town, UK | where: Park gate | when: 2026-12-05 10:00 to 12:00 | spaces: 12 | contact: Tom Hargreaves, at the park gate from 9:45am | note: Bring gloves. We have bags.
+Basketball | cost: Paid £1 per hour | reach: Local | where: Brakenhale School | when: 2026-12-06 14:30 to 15:30 | note: All welcome
+Fix-it morning | cost: Skill exchange, bring a skill to share, 2 hours | reach: Local | town: Example Town, UK | where: Library | when: 2026-12-12 10:00 to 12:30 | spaces: 0 | note: Bring something broken. Waiting list open.
+Winter lights walk | reach: Local | town: Example Town, UK | where: Village green | when: 2026-12-06 16:00 to 17:00 | status: Cancelled | note: Back in the new year
+Tea and skills swap | reach: Local | town: Example Town, UK | where: Community hall | when: 2026-12-09 14:00 to 16:00 | status: Moved | note: Now in the small hall
+Repair cafe network meet-up | cost: Free | reach: Area | town: Example County, UK | where: Library | when: 2026-12-12 10:00 to 12:00 | spaces: 20 | note: Meet organisers from nearby towns
+
+[Connection]
+# Method | details   (emails and phone numbers become links automatically)
+Email | hello@mnyplus1.org
+Accessibility help | hello@mnyplus1.org
+Phone | 01632 960123
+Text | 07700 900123
+Letter | MANY+1, Community Hall, High Street
+Social media | Find us as @mnyplus1
+In person | Sundays at basketball
+
+[Organisers]
+# Who to ask: name | project: ... | contact: ...
+Jordan Ellis | project: Basketball every Sunday | contact: jordan@example.org
+Priya Nair | project: Community tree house | contact: 01632 960234
+Sam Okafor | project: Dance hall refresh | contact: Text 07700 900234
+Mei Chen | project: Skills online evenings | contact: mei@example.org
