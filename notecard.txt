@@ -27,6 +27,8 @@
 #  FAQ: Question | answer: the reply.   Featured: when: date of the feature. Newest week shows first, older ones follow.
 #  DATES: write day first (05/12/2026 or 05.12.2026) or, safest of all, 2026-12-05. Times can be 14:30 or 2:30pm.
 #  PHONES: any format works, with the country code first for international: +44 1632 960123
+#  PROJECT NOTE: for a Vision or Active project, write the note in this order: problem, who benefits, what we have, what is missing, who can help, cost, how it continues.
+#  IMPACT: once a quarter, add one plain sentence to [Did you know], such as  This quarter: 3 projects started, 12 skills shared. Count by hand; nothing is tracked.
 #  The Local/Area/Country/Global/Remote buttons only appear once your items use two or more different reach values.
 # ---------------------------------------------------------------
 
@@ -64,6 +66,7 @@ Is it free? | answer: The notice board is free to use, with no accounts or adver
 How is the notice board paid for? | answer: It is run by volunteers. Donations, however small, are gratefully received, or you can support a project directly. No pressure, no obligation.
 Is there a simpler view? | answer: Yes. Press Simple view near the top. It shows one column, stops boxes scrolling inside the page, and removes coloured labels. Press Normal view to go back.
 Is this site accessible? | answer: We designed it to be, with a Simple view, a high-contrast dark mode and large buttons, but we cannot promise it works for everyone. If something is hard to use, tell us (see Connection) and we will try to fix it.
+How do I start a project? | answer: Say what problem it solves, who it helps, what you already have, what is missing, who could help, what it will cost and how it can carry on. Put that in a Vision idea (Share an idea) and an organiser will help you shape it.
 Do I need an account or an app? | answer: No. Just open this page. There is nothing to install.
 How do I join something? | answer: Press Join in on the item, or contact the organiser listed. Finished activities drop off by themselves.
 How do I share an idea or a worry? | answer: Press Join in on the Vision board or Share feedback. We aim to reply within 24 to 48 hours.
