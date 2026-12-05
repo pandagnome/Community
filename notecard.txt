@@ -37,13 +37,11 @@ place: Example Town, UK
 
 [Info]
 # How it started, what it aims for, and why. Replace with your own words.
-MANY+1 began as an idea to give every community a free, fast and simple place to find each other, share skills and make good things happen.
-It was started by Pandagnome, who looks after this page and answers for what appears on it. Questions or worries? hello@mnyplus1.org
-We stay independent in identity, and collaborate with others from time to time when everyone involved agrees.
-Our aim is to share opportunities, information, activities and resources, making as much as possible freely accessible to everyone.
-Where charges do apply, these will aim to remain affordable, helping ensure that activities and initiatives can continue sustainably.
-The notice board is maintained voluntarily. Any donations, however small, are gratefully received and can help towards its upkeep and future development. Alternatively, you may wish to contribute directly towards a particular project or community initiative.
-No pressure, no obligation. Just an opportunity to support something that benefits the community.
+MANY+1 began as a free, fast and simple place for a community to find each other, share skills and make good things happen.
+Started by Pandagnome, who looks after this page. Questions or worries? hello@mnyplus1.org
+We stay independent, and work with others when everyone agrees.
+Our aim is to make as much as possible free for everyone. Where there are charges, we aim to keep them affordable.
+The notice board is run by volunteers. Donations, however small, are welcome but never expected. No pressure, no obligation.
 
 [Languages]
 # Short welcome lines. Format:  Name in that language [code]: text
@@ -65,7 +63,7 @@ Português [pt]: MANY+1 é um mural comunitário gratuito. Para participar ou pe
 Is it free? | answer: The notice board is free to use, with no accounts or adverts. Each activity shows (Free), (Paid) with the amount, (Skill exchange) or (Volunteering), so you know before you go.
 How is the notice board paid for? | answer: It is run by volunteers. Donations, however small, are gratefully received, or you can support a project directly. No pressure, no obligation.
 Is there a simpler view? | answer: Yes. Press Simple view near the top. It shows one column, stops boxes scrolling inside the page, and removes coloured labels. Press Normal view to go back.
-Is this site accessible? | answer: We designed it to be, with a Simple view, a high-contrast dark mode and large buttons, but we cannot promise it works for everyone. If something is hard to use, tell us (see Connection) and we will try to fix it.
+Is this site accessible? | answer: We designed it to be, with a Simple view, a choice of colour themes (including a high-contrast Night vision) and large buttons, but we cannot promise it works for everyone. If something is hard to use, tell us (see Connection) and we will try to fix it.
 How do I start a project? | answer: Say what problem it solves, who it helps, what you already have, what is missing, who could help, what it will cost and how it can carry on. Put that in a Vision idea (Share an idea) and an organiser will help you shape it.
 Do I need an account or an app? | answer: No. Just open this page. There is nothing to install.
 How do I join something? | answer: Press Join in on the item, or contact the organiser listed. Finished activities drop off by themselves.
@@ -100,6 +98,24 @@ Playground | 25% | status: Paused | milestone: Waiting on funding
 Dance hall | 85% | status: Active | milestone: Floor sanded
 Winter fair | 70% | status: Active | milestone: Stalls booked
 Mural wall | 10% | status: Cancelled | milestone: Wall no longer available
+
+[Moments]
+# name | note: one sentence, in their own words (160 characters max). Ask permission first.
+Sam | note: The night the whole street swapped shelves, and nobody wanted to go home.
+Priya | note: I came to fix one bike and left with six new friends.
+The Tuesday Knitters | note: We started with one scarf. Now the whole town has hats.
+
+[Credits]
+# one line, shown at the bottom of the page. First names only, with permission.
+Made by the community: Sam, Priya, Amir and the Tuesday Knitters. Thank you.
+
+[Wall]
+# name | town: where | updated: date posted (YYYY-MM-DD) | note: the message (160 characters max)
+# Newest first. Checked by a person before it is added. No phone numbers, addresses or last names.
+Maya | town: Example Town | updated: 2026-12-02 | note: Anyone have a spare folding table for Saturday's craft afternoon?
+Tom | town: Example Town | updated: 2026-12-02 | note: Yes! I can drop one at the library at 10.
+Aisha | town: Example Town | updated: 2026-12-01 | note: Soup is on Thursday, 6pm. Bring a bowl, or we have spares.
+Ben | town: Example Town | updated: 2026-11-30 | note: Thank you all for the bike swap. Nine bikes found new homes!
 
 [Feedback]
 # Suggestion or concern | type: Idea or Concern | status: Open
