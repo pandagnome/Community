@@ -10,7 +10,7 @@
 #  - Every item is ONE line: main text first, then extra details after |
 #    marks, each written as  label: value
 #  - To remove something, delete its line. Finished events drop off by themselves.
-#  - Info, Did you know and Guide are plain lines, one point per line.
+#  - Info, Did you know and Guide are one point per line. Give a bold heading with:  Heading | note: text
 #
 # LABELS
 #  where: venue      when: 2026-12-05 10:00 to 12:30  (or 05/12/2026 2:30pm to 4pm)
@@ -38,7 +38,9 @@ place: Example Town, UK
 [Info]
 # How it started, what it aims for, and why. Replace with your own words.
 MANY+1 began as a free, fast and simple place for a community to find each other, share skills and make good things happen.
-Started by Pandagnome, who looks after this page. Questions or worries? hello@mnyplus1.org
+Our mission | note: Help people find each other, share skills and make good things happen.
+Meet the team | note: Started by Pandagnome, who looks after this page. Questions or worries? hello@mnyplus1.org
+Mascot | note: The panda gnome above is made of text, so it costs almost no data.
 We stay independent, and work with others when everyone agrees.
 Our aim is to make as much as possible free for everyone. Where there are charges, we aim to keep them affordable.
 The notice board is run by volunteers. Donations, however small, are welcome but never expected. No pressure, no obligation.
@@ -73,16 +75,25 @@ Who runs this? | answer: It was started by Pandagnome and is looked after by vol
 Is my information kept? | answer: Only what you choose to send, and only as long as needed. Ask us at any time to remove it.
 
 [Did you know]
-This whole page is smaller than a typical photo, so it loads quickly on slow connections.
+Fun fact: this whole page is about 20 KB. A typical web page is over 2,000 KB, so you save data every visit.
 Anyone can start an idea on the Vision board. You do not need to be an expert.
 
 [Guide]
-Look for the label on each activity: (Free) costs nothing. (Paid) shows the amount, such as £1 per hour. (Skill exchange) means you give a skill in return, with the time, place and date shown. (Volunteering) means you help in some way, such as chatting and guiding people in the hall, and some offer free or cheaper food.
-Be kind and welcoming. Everyone starts somewhere.
-Meet in public places and tell someone where you are going.
-Keep personal details private. Never share bank details.
-If something feels wrong, leave and tell an organiser.
-If anyone is in immediate danger, call your local emergency number first. Then tell an organiser. Concerns about a listing or a person can be raised through Public feedback or by email, and organisers can mark or remove a listing while it is looked into.
+# Etiquette | note: ...   Items with a name and a note show the name in bold. Add link: https://... to make the name a link.
+Etiquette | note: Be kind and welcoming. Everyone starts somewhere.
+Safety & Rules | note: Meet in public places, tell someone where you are going, keep personal details private and never share bank details. If something feels wrong, leave and tell an organiser.
+Getting started | note: Pick a filter, find something near you and press Join in. Or just say hello.
+Tutorial (video) | note: Optional. A short video that opens only if you choose it. | link: https://example.org/tutorial
+Labels | note: (Free) costs nothing. (Paid) shows the amount. (Skill exchange) means you give a skill in return. (Volunteering) means you help in some way.
+In an emergency | note: If anyone is in immediate danger, call your local emergency number first, then tell an organiser. Concerns can be raised through Feedback or by email.
+
+[Features]
+# Tool | note: what it does | status: Available, Optional or Coming soon | link: https://...
+# Languages and Themes have their own buttons. List the other extras here.
+Useful resources | note: Free guides, help lines and local services. | link: https://example.org/resources
+Optional AI support | note: Always a choice, never required. A person is always there to answer. | status: Planned
+Community content | note: Music, media, art and literature shared by the community. | status: Coming soon
+Sponsor & Collaboration | note: Want to help or work with us? Get in touch. | link: mailto:hello@mnyplus1.org
 
 [Featured]
 # name | for: what they did | when: date it was featured (weekly)
@@ -100,13 +111,13 @@ Winter fair | 70% | status: Active | milestone: Stalls booked
 Mural wall | 10% | status: Cancelled | milestone: Wall no longer available
 
 [Moments]
-# name | note: one sentence, in their own words (160 characters max). Ask permission first.
+# name | note: one sentence, in their own words (160 characters max). Ask permission first. Shown as Shared memories in the Community wall.
 Sam | note: The night the whole street swapped shelves, and nobody wanted to go home.
 Priya | note: I came to fix one bike and left with six new friends.
 The Tuesday Knitters | note: We started with one scarf. Now the whole town has hats.
 
 [Credits]
-# one line, shown at the bottom of the page. First names only, with permission.
+# one line, shown in the Feedback & Credits board. First names only, with permission.
 Made by the community: Sam, Priya, Amir and the Tuesday Knitters. Thank you.
 
 [Wall]
