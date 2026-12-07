@@ -63,7 +63,7 @@ Português [pt]: MANY+1 é um mural comunitário gratuito. Para participar ou pe
 Is it free? | answer: The notice board is free to use, with no accounts or adverts. Each activity shows (Free), (Paid) with the amount, (Skill exchange) or (Volunteering), so you know before you go.
 How is the notice board paid for? | answer: It is run by volunteers. Donations, however small, are gratefully received, or you can support a project directly. No pressure, no obligation.
 Is there a simpler view? | answer: Yes. Press Simple view near the top. It shows one column, stops boxes scrolling inside the page, and removes coloured labels. Press Normal view to go back.
-Is this site accessible? | answer: We designed it to be, with a Simple view, a choice of colour themes (including a high-contrast Night vision) and large buttons, but we cannot promise it works for everyone. If something is hard to use, tell us (see Connection) and we will try to fix it.
+Is this site accessible? | answer: We designed it to be, with a Simple view, a choice of colour themes (including a high-contrast Night Vision) and large buttons, but we cannot promise it works for everyone. If something is hard to use, tell us (see Connection) and we will try to fix it.
 How do I start a project? | answer: Say what problem it solves, who it helps, what you already have, what is missing, who could help, what it will cost and how it can carry on. Put that in a Vision idea (Share an idea) and an organiser will help you shape it.
 Do I need an account or an app? | answer: No. Just open this page. There is nothing to install.
 How do I join something? | answer: Press Join in on the item, or contact the organiser listed. Finished activities drop off by themselves.
