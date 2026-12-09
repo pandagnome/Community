@@ -41,9 +41,9 @@ Demo: yes
 [Info]
 # How it started, what it aims for, and why. Replace with your own words.
 MANY+1 began as a free, fast and simple place for a community to find each other, share skills and make good things happen.
-Our mission | note: Help people find each other, share skills and make good things happen.
-Meet the team | note: Started by Pandagnome, who looks after this page. Questions or worries? hello@mnyplus1.org
-Mascot | note: The panda gnome above is made of text, so it costs almost no data.
+Our mission: Help people find each other, share skills and make good things happen.
+Meet the team: Started by Pandagnome, who looks after this page. Questions or worries? hello@mnyplus1.org
+Mascot: The panda gnome above is made of text, so it costs almost no data.
 We stay independent, and work with others when everyone agrees.
 Our aim is to make as much as possible free for everyone. Where there are charges, we aim to keep them affordable.
 The notice board is run by volunteers. Donations, however small, are welcome but never expected. No pressure, no obligation.
