@@ -21,8 +21,9 @@
 #  type: Need | Offer | Event | Project | Idea (a label to show what it is)
 #  Times are shown as written. For a remote event across countries, give the time zone in note:
 #  updated: 2026-12-01 (the date you last checked it; shows "Checked 1 Dec" and, after 90 days, "Not checked lately")
+#  organiser: yes (shows CHECKED ORGANISER: only when you have checked the organiser and their contact details)
 #  confirmed: yes (only when the organiser has told you the details are right)
-#  join: yes (adds a Join button)      milestone: next step (Progress tracker)
+#  join: yes (adds a Join button; every Vision and Active item also gets Save and Share)      milestone: next step (Progress tracker)
 #  contact: name, email or phone (Vision and Active items)   link: https://...
 #  FAQ: Question | answer: the reply.   Featured: when: date of the feature. Newest week shows first, older ones follow.
 #  DATES: write day first (05/12/2026 or 05.12.2026) or, safest of all, 2026-12-05. Times can be 14:30 or 2:30pm.
@@ -34,6 +35,8 @@
 
 [Site]
 place: Example Town, UK
+# Demo: yes shows a banner saying the listings are examples. DELETE this line when you use real listings.
+Demo: yes
 
 [Info]
 # How it started, what it aims for, and why. Replace with your own words.
@@ -62,10 +65,11 @@ Português [pt]: MANY+1 é um mural comunitário gratuito. Para participar ou pe
 
 [FAQ]
 # Question | answer: short reply. Delete the whole [FAQ] section to hide the box.
+Can I save or share something? | answer: Yes. Press Save on a listing to keep it on this device only. Nobody else can see your saved list. Press Share to send it to someone. Press Saved at the top to see your list.
 Is it free? | answer: The notice board is free to use, with no accounts or adverts. Each activity shows (Free), (Paid) with the amount, (Skill exchange) or (Volunteering), so you know before you go.
 How is the notice board paid for? | answer: It is run by volunteers. Donations, however small, are gratefully received, or you can support a project directly. No pressure, no obligation.
-Is there a simpler view? | answer: Yes. Press Simple view near the top. It shows one column, stops boxes scrolling inside the page, and removes coloured labels. Press Normal view to go back.
-Is this site accessible? | answer: We designed it to be, with a Simple view, a choice of colour themes (including a high-contrast Night Vision) and large buttons, but we cannot promise it works for everyone. If something is hard to use, tell us (see Connection) and we will try to fix it.
+Is there a simpler view? | answer: Yes. Press Easy mode near the top. It shows one column, stops boxes scrolling inside the page, and removes coloured labels. Press Normal view to go back.
+Is this site accessible? | answer: We designed it to be, with an Easy mode (bigger text and buttons), a choice of colour themes (including a high-contrast Night Vision) and large buttons, but we cannot promise it works for everyone. If something is hard to use, tell us (see Connection) and we will try to fix it.
 How do I start a project? | answer: Say what problem it solves, who it helps, what you already have, what is missing, who could help, what it will cost and how it can carry on. Put that in a Vision idea (Share an idea) and an organiser will help you shape it.
 Do I need an account or an app? | answer: No. Just open this page. There is nothing to install.
 How do I join something? | answer: Press Join in on the item, or contact the organiser listed. Finished activities drop off by themselves.
@@ -86,6 +90,12 @@ Getting started | note: Pick a filter, find something near you and press Join in
 Tutorial (video) | note: Optional. A short video that opens only if you choose it. | link: https://example.org/tutorial
 Labels | note: (Free) costs nothing. (Paid) shows the amount. (Skill exchange) means you give a skill in return. (Volunteering) means you help in some way.
 In an emergency | note: If anyone is in immediate danger, call your local emergency number first, then tell an organiser. Concerns can be raised through Feedback or by email.
+
+[Weekly]
+# Three short items shown as "This week at MANY+1". Change them once a week.  Heading | note: text
+Something happening | note: Craft and chat afternoon, today at the community hall.
+Someone doing good | note: Thank you to the Tuesday Knitters for the warm hats.
+Something new to join | note: Fix-it mornings start this month. Bring something broken.
 
 [Features]
 # Tool | note: what it does | status: Available, Optional or Coming soon | link: https://...
@@ -140,7 +150,7 @@ Basketball every Sunday | type: Event | how: In person | reach: Local | where: B
 Community tree house | type: Project | how: Both | reach: Local | town: Example Town, UK | where: Field behind the school | join: yes | contact: 01632 960234 | note: Looking for carpenters, painters and designers
 Skills online evenings | type: Event | how: Remote | reach: Remote | when: 2026-12-03 19:00 to 20:00 | join: yes | contact: mei@example.org | note: Video call. Join from your phone.
 Street swap shelf | type: Idea | how: In person | reach: Local | town: Example Town, UK | updated: 2026-08-01 | note: Where should it go? Share your thoughts
-Spare meeting room | type: Offer | how: In person | reach: Local | town: Example Town, UK | where: Community hall | cost: Free | join: yes | contact: hello@example.org | updated: 2026-12-01 | confirmed: yes | note: Free on weekday mornings
+Spare meeting room | organiser: yes | type: Offer | how: In person | reach: Local | town: Example Town, UK | where: Community hall | cost: Free | join: yes | contact: hello@example.org | updated: 2026-12-01 | confirmed: yes | note: Free on weekday mornings
 Gardening tools needed | type: Need | how: In person | reach: Local | town: Example Town, UK | join: yes | contact: hello@example.org | updated: 2026-12-01 | note: Spades, forks and gloves for the community garden
 Good news swap | type: Idea | how: Remote | reach: Global | join: yes | note: Share one good-news story from your community
 Warm clothes drive | type: Project | how: Both | reach: Country | town: UK | join: yes | note: Communities across the country collecting for winter
