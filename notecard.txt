@@ -66,20 +66,22 @@ Português [pt]: MANY+1 é um mural comunitário gratuito. Para participar ou pe
 [FAQ]
 # Question | answer: short reply. Delete the whole [FAQ] section to hide the box.
 Can I save or share something? | answer: Yes. Press Save on a listing to keep it on this device only. Nobody else can see your saved list. Press Share to send it to someone. Open Filters at the top and choose Saved to see your list.
+Can I pick what I like? | answer: Yes. Press More, then choose My interests. Your picks stay on this device only. We use them to choose your daily suggestion, and Filters gets a My interests button.
+Does it work offline? | answer: After one visit, yes. The page and the last notecard are kept on your device, so it opens without signal. We show a note when you are looking at a saved copy.
 Is it free? | answer: The notice board is free to use, with no accounts or adverts. Each activity shows (Free), (Paid) with the amount, (Skill exchange) or (Volunteering), so you know before you go.
 How is the notice board paid for? | answer: It is run by volunteers. Donations, however small, are gratefully received, or you can support a project directly. No pressure, no obligation.
 Is there a simpler view? | answer: Yes. Press More at the top, then Easy mode. It shows one column, stops boxes scrolling inside the page, and removes coloured labels. Press Normal view to go back.
-Is this site accessible? | answer: We designed it to be, with an Easy mode (bigger text and buttons), a choice of colour themes (including a high-contrast Night Vision) and large buttons, but we cannot promise it works for everyone. If something is hard to use, tell us (see Connection) and we will try to fix it.
+Is this site accessible? | answer: We designed it to be, with an Easy mode (bigger text and buttons), a choice of colour themes (including a high-contrast Emerald Matrix) and large buttons, but we cannot promise it works for everyone. If something is hard to use, tell us (see Contact us) and we will try to fix it.
 How do I start a project? | answer: Say what problem it solves, who it helps, what you already have, what is missing, who could help, what it will cost and how it can carry on. Put that in a Vision idea (Share an idea) and an organiser will help you shape it.
 Do I need an account or an app? | answer: No. Just open this page. There is nothing to install.
 How do I join something? | answer: Press Join in on the item, or contact the organiser listed. Finished activities drop off by themselves.
 How do I share an idea or a worry? | answer: Press Join in on the Vision board or Share feedback. We aim to reply within 24 to 48 hours.
-I have no phone or internet. What can I do? | answer: Ask for a printed copy or a phone call, or ask a friend or buddy to help. See Connection.
+I have no phone or internet. What can I do? | answer: Ask for a printed copy or a phone call, or ask a friend or buddy to help. See Contact us.
 Who runs this? | answer: It was started by Pandagnome and is looked after by volunteers. Everything listed is shared by other people, so please read our policy.
 Is my information kept? | answer: Only what you choose to send, and only as long as needed. Ask us at any time to remove it.
 
 [Did you know]
-Fun fact: this whole page is about 27 KB. A typical web page is over 2,000 KB, so you save data every visit.
+Fun fact: this whole page is about 28 KB. A typical web page is over 2,000 KB, so you save data every visit.
 Anyone can start an idea on the Vision board. You do not need to be an expert.
 
 [Guide]
@@ -165,7 +167,7 @@ Winter lights walk | reach: Local | town: Example Town, UK | where: Village gree
 Tea and skills swap | reach: Local | town: Example Town, UK | where: Community hall | when: 2026-12-09 14:00 to 16:00 | status: Moved | note: Now in the small hall
 Repair cafe network meet-up | cost: Free | reach: Area | town: Example County, UK | where: Library | when: 2026-12-12 10:00 to 12:00 | spaces: 20 | note: Meet organisers from nearby towns
 
-[Connection]
+[Contact us]
 # Method | details   (emails and phone numbers become links automatically)
 Email | hello@mnyplus1.org
 Accessibility help | hello@mnyplus1.org
