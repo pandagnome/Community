@@ -20,6 +20,7 @@
 #  cost: Free | Paid £1 per hour | Skill exchange cooking for DIY help | Volunteering free lunch (shows a (Free), (Paid), (Skill exchange) or (Volunteering) label)
 #  type: Need | Offer | Event | Project | Idea (a label to show what it is)
 #  Times are shown as written. For a remote event across countries, give the time zone in note:
+#  priced: 2026-12-01 (the date you last confirmed the price; shows "Price checked 1 Dec" next to a cost: line)
 #  updated: 2026-12-01 (the date you last checked it; shows "Checked 1 Dec" and, after 90 days, "Not checked lately")
 #  organiser: yes (shows CHECKED ORGANISER: only when you have checked the organiser and their contact details)
 #  confirmed: yes (only when the organiser has told you the details are right)
@@ -72,7 +73,10 @@ Is it free? | answer: The notice board is free to use, with no accounts or adver
 How is the notice board paid for? | answer: It is run by volunteers. Donations, however small, are gratefully received, or you can support a project directly. No pressure, no obligation.
 Is there a simpler view? | answer: Yes. Press More at the top, then Easy mode. It shows one column, stops boxes scrolling inside the page, and removes coloured labels. Press Normal view to go back.
 How do I know an entry is up to date? | answer: Each entry can show when it was last checked. Finished events drop off by themselves, and anything not checked for 90 days is marked "Not checked lately".
-Accessibility statement | answer: We have tested with Lighthouse, WAVE and axe checks, with the keyboard only, in three colour themes, and with larger text. We have not yet tested with real screen readers, and some translations have not been checked by fluent speakers. If you find a barrier, tell us (see Contact us) and we will try to fix it.
+How do I send in a listing? | answer: Email hello@mnyplus1.org with: what, where, when, cost (free or the price), who to ask, and whether people can join. A volunteer checks it and replies within 3 working days. Nothing goes live unchecked.
+What do "Free" and "Paid" mean? | answer: Free means no charge at all. Low cost shows the price, with the date it was last confirmed, because prices change. If a price is wrong, tell us (see Contact us).
+What changed lately? | answer: Example log: 14 Dec: topic filters and WhatsApp sharing added. 7 Dec: works offline for a week. Keep this list short and add a line when something changes.
+Accessibility statement | answer: We tested with Lighthouse, WAVE and axe checks, with the keyboard only, in three colour themes and with larger text. We have not yet tested with real screen readers, and some translations are not checked by fluent speakers. Found a barrier? Tell us (see Contact us).
 Is this site accessible? | answer: We designed it to be, with an Easy mode (bigger text and buttons), a choice of colour themes (including a high-contrast Emerald Matrix) and large buttons, but we cannot promise it works for everyone. If something is hard to use, tell us (see Contact us) and we will try to fix it.
 How do I start a project? | answer: Say what problem it solves, who it helps, what you already have, what is missing, who could help, what it will cost and how it can carry on. Put that in a Vision idea (Share an idea) and an organiser will help you shape it.
 Do I need an account or an app? | answer: No. Just open this page. There is nothing to install.
@@ -152,7 +156,7 @@ Add a quiet hour to the craft afternoon | type: Idea | status: Open
 # Ideas and dreams being shaped. Not happening yet
 Basketball every Sunday | type: Event | how: In person | reach: Local | where: Brakenhale School | join: yes | contact: jordan@example.org | note: All welcome, any level
 Community tree house | type: Project | how: Both | reach: Local | town: Example Town, UK | where: Field behind the school | join: yes | contact: 01632 960234 | note: Looking for carpenters, painters and designers
-Skills online evenings | type: Event | how: Remote | reach: Remote | when: 2026-12-03 19:00 to 20:00 | join: yes | contact: mei@example.org | note: Video call. Join from your phone.
+Skills online evenings | type: Event | how: Remote | reach: Remote | when: 2027-01-14 19:00 to 20:00 | join: yes | contact: mei@example.org | note: Video call. Join from your phone.
 Street swap shelf | type: Idea | how: In person | reach: Local | town: Example Town, UK | updated: 2026-08-01 | note: Where should it go? Share your thoughts
 Spare meeting room | organiser: yes | type: Offer | how: In person | reach: Local | town: Example Town, UK | where: Community hall | cost: Free | join: yes | contact: hello@example.org | updated: 2026-12-01 | confirmed: yes | note: Free on weekday mornings
 Gardening tools needed | type: Need | how: In person | reach: Local | town: Example Town, UK | join: yes | contact: hello@example.org | updated: 2026-12-01 | note: Spades, forks and gloves for the community garden
@@ -160,14 +164,19 @@ Good news swap | type: Idea | how: Remote | reach: Global | join: yes | note: Sh
 Warm clothes drive | type: Project | how: Both | reach: Country | town: UK | join: yes | note: Communities across the country collecting for winter
 
 [Active]
-# Happening now and coming up
-Craft and chat afternoon | cost: Free | reach: Local | town: Example Town, UK | where: Community hall | when: 2026-12-07 11:30 to 23:59 | spaces: 8 | note: Drop in any time. Tea provided.
-Street litter pick | cost: Volunteering, bags and refreshments provided | reach: Local | town: Example Town, UK | where: Park gate | when: 2026-12-05 10:00 to 12:00 | spaces: 12 | contact: Tom Hargreaves, at the park gate from 9:45am | note: Bring gloves. We have bags.
-Basketball | cost: Paid £1 per hour | reach: Local | where: Brakenhale School | when: 2026-12-06 14:30 to 15:30 | note: All welcome
-Fix-it morning | cost: Skill exchange, bring a skill to share, 2 hours | reach: Local | town: Example Town, UK | where: Library | when: 2026-12-12 10:00 to 12:30 | spaces: 0 | note: Bring something broken. Waiting list open.
-Winter lights walk | reach: Local | town: Example Town, UK | where: Village green | when: 2026-12-06 16:00 to 17:00 | status: Cancelled | note: Back in the new year
-Tea and skills swap | reach: Local | town: Example Town, UK | where: Community hall | when: 2026-12-09 14:00 to 16:00 | status: Moved | note: Now in the small hall
-Repair cafe network meet-up | cost: Free | reach: Area | town: Example County, UK | where: Library | when: 2026-12-12 10:00 to 12:00 | spaces: 20 | note: Meet organisers from nearby towns
+# Happening now and coming up. The examples below are fictional: community, council, charity and public-project listings.
+Craft and chat afternoon | cost: Free | reach: Local | town: Example Town, UK | where: Community hall | when: 2026-12-17 11:30 to 16:00 | spaces: 8 | note: Drop in any time. Tea provided.
+Street litter pick | cost: Volunteering, bags and refreshments provided | reach: Local | town: Example Town, UK | where: Park gate | when: 2027-01-10 10:00 to 12:00 | spaces: 12 | contact: Tom Hargreaves, at the park gate from 9:45am | note: Bring gloves. We have bags.
+Basketball | cost: Paid £1 per hour | priced: 2026-12-10 | reach: Local | where: Brakenhale School | when: 2026-12-20 14:30 to 15:30 | note: All welcome
+Fix-it morning | cost: Skill exchange, bring a skill to share, 2 hours | reach: Local | town: Example Town, UK | where: Library | when: 2026-12-19 10:00 to 12:30 | spaces: 0 | note: Bring something broken. Waiting list open.
+Winter lights walk | reach: Local | town: Example Town, UK | where: Village green | when: 2026-12-20 16:00 to 17:00 | status: Cancelled | note: Back in the new year
+Tea and skills swap | reach: Local | town: Example Town, UK | where: Community hall | when: 2026-12-21 14:00 to 16:00 | status: Moved | note: Now in the small hall
+Winter coat collection | cost: Free | reach: Local | town: Example Town, UK | where: Library | when: 2026-12-16 10:00 to 16:00 | organiser: yes | updated: 2026-12-10 | note: Example Warm Hearts (a fictional charity) collects clean coats for people in need.
+Food bank volunteer morning | cost: Volunteering, lunch provided | reach: Local | town: Example Town, UK | where: Example Food Bank | when: 2026-12-23 09:30 to 12:30 | spaces: 10 | updated: 2026-12-10 | note: Sort and pack parcels. No experience needed. Run by a fictional charity.
+Free energy-saving advice | cost: Free | reach: Local | town: Example Town, UK | where: Library | when: 2027-01-06 14:00 to 16:00 | updated: 2026-12-10 | note: Example Advice Desk shows simple ways to cut heating bills. No booking.
+Council budget drop-in | cost: Free | reach: Area | town: Example County, UK | where: Town hall | when: 2026-12-18 17:00 to 19:00 | organiser: yes | confirmed: yes | updated: 2026-12-10 | note: Have your say on local services. Run by Example County Council (fictional).
+Repair cafe network meet-up | cost: Free | reach: Area | town: Example County, UK | where: Library | when: 2027-01-09 10:00 to 12:00 | spaces: 20 | note: Meet organisers from nearby towns
+Park tree planting day | cost: Volunteering, tools provided | reach: Local | town: Example Town, UK | where: Example Park | when: 2026-12-19 10:00 to 13:00 | spaces: 30 | updated: 2026-12-10 | note: A public project with the Town Council and Friends of the Park. All ages.
 
 [Contact us]
 # Method | details   (emails and phone numbers become links automatically)
@@ -185,3 +194,8 @@ Jordan Ellis | project: Basketball every Sunday | contact: jordan@example.org
 Priya Nair | project: Community tree house | contact: 01632 960234
 Sam Okafor | project: Dance hall refresh | contact: Text 07700 900234
 Mei Chen | project: Skills online evenings | contact: mei@example.org
+# PARTNERS AND AMBASSADORS (fictional examples, to show how it can work). Delete or replace them.
+Example Library (fictional partner) | project: Hosts Fix-it mornings and our printed notices | contact: library@example.org
+Example Food Bank (fictional partner) | project: Shares weekly needs and free-meal listings | contact: foodbank@example.org
+Example Advice Desk (fictional partner) | project: Helps with bills and says which help is free | contact: advice@example.org
+Ana Reyes (fictional area ambassador) | project: Welcomes neighbours and checks Example Town listings | contact: ana@example.org
