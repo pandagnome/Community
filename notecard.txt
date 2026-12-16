@@ -1,4 +1,4 @@
-# MANY+1 NOTECARD
+# Valorous NOTECARD
 # ---------------------------------------------------------------
 # HOW TO USE
 #  1. Open this file in Notepad (or any text editor) and change it.
@@ -41,7 +41,7 @@ Demo: yes
 
 [Info]
 # How it started, what it aims for, and why. Replace with your own words.
-MANY+1 began as a free, fast and simple place for a community to find each other, share skills and make good things happen.
+Valorous began as a free, fast and simple place for a community to find each other, share skills and make good things happen.
 Our mission: Help people find each other, share skills and make good things happen.
 Meet the team: Started by Pandagnome, who looks after this page. Questions or worries? hello@mnyplus1.org
 Mascot: The panda gnome above is made of text, so it costs almost no data.
@@ -53,16 +53,16 @@ The notice board is run by volunteers. Donations, however small, are welcome but
 # Short welcome lines. Format:  Name in that language [code]: text
 # Keep English first and keep the others saying the same thing, so helpers can match them.
 # Please have a fluent speaker check each one before launch.
-English [en]: MANY+1 is a free community noticeboard. To join in or ask a question, email hello@mnyplus1.org.
-中文 [zh]: MANY+1 是一个免费的社区公告板。如需参与或咨询，请发送电子邮件至 hello@mnyplus1.org。
-हिन्दी [hi]: MANY+1 एक मुफ़्त सामुदायिक सूचना-पट है। जुड़ने या कुछ पूछने के लिए hello@mnyplus1.org पर ईमेल करें।
-Español [es]: MANY+1 es un tablón comunitario gratuito. Para participar o preguntar, escribe a hello@mnyplus1.org.
-Français [fr]: MANY+1 est un tableau d'affichage communautaire gratuit. Pour participer ou poser une question, écrivez à hello@mnyplus1.org.
-العربية [ar]: MANY+1 لوحة إعلانات مجتمعية مجانية. للمشاركة أو للاستفسار، راسلونا على hello@mnyplus1.org
-বাংলা [bn]: MANY+1 একটি বিনামূল্যের কমিউনিটি নোটিশবোর্ড। অংশ নিতে বা কিছু জানতে hello@mnyplus1.org ঠিকানায় ইমেইল করুন।
-Português [pt]: MANY+1 é um mural comunitário gratuito. Para participar ou perguntar, escreva para hello@mnyplus1.org.
-Русский [ru]: MANY+1 — бесплатная общественная доска объявлений. Чтобы присоединиться или задать вопрос, напишите на hello@mnyplus1.org.
-اردو [ur]: MANY+1 ایک مفت کمیونٹی نوٹس بورڈ ہے۔ شامل ہونے یا کچھ پوچھنے کے لیے hello@mnyplus1.org پر ای میل کریں۔
+English [en]: Valorous is a free community noticeboard. To join in or ask a question, email hello@mnyplus1.org.
+中文 [zh]: Valorous 是一个免费的社区公告板。如需参与或咨询，请发送电子邮件至 hello@mnyplus1.org。
+हिन्दी [hi]: Valorous एक मुफ़्त सामुदायिक सूचना-पट है। जुड़ने या कुछ पूछने के लिए hello@mnyplus1.org पर ईमेल करें।
+Español [es]: Valorous es un tablón comunitario gratuito. Para participar o preguntar, escribe a hello@mnyplus1.org.
+Français [fr]: Valorous est un tableau d'affichage communautaire gratuit. Pour participer ou poser une question, écrivez à hello@mnyplus1.org.
+العربية [ar]: Valorous لوحة إعلانات مجتمعية مجانية. للمشاركة أو للاستفسار، راسلونا على hello@mnyplus1.org
+বাংলা [bn]: Valorous একটি বিনামূল্যের কমিউনিটি নোটিশবোর্ড। অংশ নিতে বা কিছু জানতে hello@mnyplus1.org ঠিকানায় ইমেইল করুন।
+Português [pt]: Valorous é um mural comunitário gratuito. Para participar ou perguntar, escreva para hello@mnyplus1.org.
+Русский [ru]: Valorous — бесплатная общественная доска объявлений. Чтобы присоединиться или задать вопрос, напишите на hello@mnyplus1.org.
+اردو [ur]: Valorous ایک مفت کمیونٹی نوٹس بورڈ ہے۔ شامل ہونے یا کچھ پوچھنے کے لیے hello@mnyplus1.org پر ای میل کریں۔
 
 [FAQ]
 # Question | answer: short reply. Delete the whole [FAQ] section to hide the box.
@@ -100,7 +100,7 @@ Labels | note: (Free) costs nothing. (Paid) shows the amount. (Skill exchange) m
 In an emergency | note: If anyone is in immediate danger, call your local emergency number first, then tell an organiser. Concerns can be raised through Feedback or by email.
 
 [Weekly]
-# Three short items shown as "This week at MANY+1". Change them once a week.  Heading | note: text
+# Three short items shown as "This week at Valorous". Change them once a week.  Heading | note: text
 Something happening | note: Craft and chat afternoon, today at the community hall.
 Someone doing good | note: Thank you to the Tuesday Knitters for the warm hats.
 Something new to join | note: Fix-it mornings start this month. Bring something broken.
@@ -184,7 +184,7 @@ Email | hello@mnyplus1.org
 Accessibility help | hello@mnyplus1.org
 Phone | 01632 960123
 Text | 07700 900123
-Letter | MANY+1, Community Hall, High Street
+Letter | Valorous, Community Hall, High Street
 Social media | Find us as @mnyplus1
 In person | Sundays at basketball
 
