@@ -1,4 +1,4 @@
-var C="m1-v2",MAX=6048e5;
+var C="m1-v3",MAX=6048e5;
 function fresh(m){var d=m&&m.headers.get("date");return m&&(!d||Date.now()-new Date(d)<MAX)?m:0}
 self.addEventListener("install",function(e){e.waitUntil(self.skipWaiting())});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(n){return n!==C}).map(function(n){return caches.delete(n)}))}).then(function(){return self.clients.claim()}))});
