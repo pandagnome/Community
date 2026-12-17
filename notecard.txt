@@ -41,10 +41,16 @@ Demo: yes
 
 [Info]
 # How it started, what it aims for, and why. Replace with your own words.
-Valorous began as a free, fast and simple place for a community to find each other, share skills and make good things happen.
+Once upon a time, beside an old oak tree, a little red panda was out for a stroll when he spotted a very serious-looking garden gnome. "Nice hat," said Panda. The gnome said nothing. Gnomes are very good at that.
+Panda leaned in for a closer look. Click! A secret door swung open and down he tumbled, bouncing down the stairs like a startled beach ball, into a hidden underground world.
+Glowing caverns. Tiny workshops. Hundreds of busy little gnomes hammering, stirring and sorting, all while the humans slept above, having no idea.
+Panda tiptoed along, gazing at everything, and BUMP! He walked straight into one of them. The whole cavern went quiet. Then a crowd gathered, very slowly, the way crowds do when something interesting has fallen into their kitchen.
+"Well, he's certainly not like any of us!" said the Senior Gnome, stroking his mighty beard. (It was so mighty it had its own beard.) "Well, he hasn't eaten us yet!" giggled another. "Give it time," whispered a third. Panda looked offended. He'd only had breakfast.
+Then a cheeky little gnome marched forward and plonked a tiny red hat on Panda's head. "There! That suits you. You're one of us now!" And so, Pandagnome was born. (The hat was a bit small, but he wore it with honor.)
+Soon Panda learned that every gnome had a different talent: one could fix anything, one could grow anything, one could cook anything, and one could do absolutely nothing but was wonderful at it. By helping each other and sharing what they could offer, wonderful things began to happen.
+Different people. Different ideas. Many communities. Because everyone has something to bring to the table. Welcome to Valorous!
 Our mission: Help people find each other, share skills and make good things happen.
 Meet the team: Started by Pandagnome, who looks after this page. Questions or worries? hello@mnyplus1.org
-Mascot: The panda gnome above is made of text, so it costs almost no data.
 We stay independent, and work with others when everyone agrees.
 Our aim is to make as much as possible free for everyone. Where there are charges, we aim to keep them affordable.
 The notice board is run by volunteers. Donations, however small, are welcome but never expected. No pressure, no obligation.
