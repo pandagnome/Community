@@ -1,0 +1,7 @@
+# Archive for Bored of Notice?
+# Ended listings live here, so the page stays small and fast.
+# Same format as notecard.txt. Delete any line, or this whole file, whenever you like.
+# People see these only when they press "Show archive" in the Menu.
+
+[Active]
+Autumn bake sale | cost: Free | reach: Local | town: Example Town, UK | where: Church hall | when: 2026-10-10 10:00 to 13:00 | note: An example of an ended listing. Cakes were sold for charity.
