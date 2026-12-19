@@ -118,7 +118,7 @@ Something new to join | note: Fix-it mornings start this month. Bring something 
 # Tool | note: what it does | status: Available, Optional or Coming soon | link: https://...
 # Languages and Themes have their own buttons. List the other extras here.
 Useful resources | note: Free guides, help lines and local services. | link: https://example.org/resources
-Optional AI support | note: Always a choice, never required. A person is always there to answer. | status: Planned
+Optional AI Support | note: Always a choice, never a requirement. // * Ordinary automation for interest matching, updates and notifications. // * Human involvement for questions, support and decisions. // * Optional, isolated AI only where there is a demonstrable benefit. // Technology should support people, not replace human connection. A real person is always available to listen, answer and help. | status: Planned
 Community content | note: Music, media, art and literature shared by the community. | status: Coming soon
 Sponsor & Collaboration | note: Want to help or work with us? Get in touch. | link: mailto:hello@bonjour.io
 
