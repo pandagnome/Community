@@ -21,6 +21,8 @@
 #  type: Need | Offer | Event | Project | Idea (a label to show what it is)
 #  Times are shown as written. For a remote event across countries, give the time zone in note:
 #  priced: 2026-12-01 (the date you last confirmed the price; shows "Price checked 1 Dec" next to a cost: line)
+#  until: 2027-03-01 (the last day to show it; after that it disappears from the page by itself. Use it for offers, seasonal items and anything with an end date)
+#  ARCHIVE: copy ended listings into a file called archive.txt (same format) to keep them without slowing the page. "Show archive" in the Menu loads it. Delete lines from archive.txt, or the whole file, whenever you like.
 #  updated: 2026-12-01 (the date you last checked it; shows "Checked 1 Dec" and, after 90 days, "Not checked lately")
 #  organiser: yes (shows CHECKED ORGANISER: only when you have checked the organiser and their contact details)
 #  confirmed: yes (only when the organiser has told you the details are right)
@@ -84,7 +86,7 @@ Is there a simpler view? | answer: Yes. Press More at the top, then Easy mode. I
 How do I know an entry is up to date? | answer: Each entry can show when it was last checked. Finished events drop off by themselves, and anything not checked for 90 days is marked "Not checked lately".
 How do I send in a listing? | answer: Email hello@bonjour.io with: what, where, when, cost (free or the price), who to ask, and whether people can join. A volunteer checks it and replies within 3 working days. Nothing goes live unchecked.
 What do "Free" and "Paid" mean? | answer: Free means no charge at all. Low cost shows the price, with the date it was last confirmed, because prices change. If a price is wrong, tell us (see Contact us).
-What changed lately? | answer: Example log: 14 Dec: topic filters and WhatsApp sharing added. 7 Dec: works offline for a week. Keep this list short and add a line when something changes.
+What changed lately? | answer: Example log: 14 Dec: topic filters and Signal sharing added. 7 Dec: works offline for a week. Keep this list short and add a line when something changes.
 Accessibility statement | answer: We tested with Lighthouse, WAVE and axe checks, with the keyboard only, in three colour themes and with larger text. We have not yet tested with real screen readers, and some translations are not checked by fluent speakers. Found a barrier? Tell us (see Contact us).
 Is this site accessible? | answer: We designed it to be, with an Easy mode (bigger text and buttons), a choice of colour themes (including a high-contrast Emerald Matrix) and large buttons, but we cannot promise it works for everyone. If something is hard to use, tell us (see Contact us) and we will try to fix it.
 How do I start a project? | answer: Say what problem it solves, who it helps, what you already have, what is missing, who could help, what it will cost and how it can carry on. Put that in a Vision idea (Share an idea) and an organiser will help you shape it.
@@ -96,7 +98,7 @@ Who runs this? | answer: It was started by Pandagnome and is looked after by vol
 Is my information kept? | answer: Only what you choose to send, and only as long as needed. Ask us at any time to remove it.
 
 [Did you know]
-Fun fact: this whole page is about 28 KB. A typical web page is over 2,000 KB, so you save data every visit.
+Fun fact: this whole page is under 40 KB. A typical web page is over 2,000 KB, so you save data every visit.
 Anyone can start an idea on the Vision board. You do not need to be an expert.
 
 [Guide]
