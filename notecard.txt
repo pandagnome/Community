@@ -1,4 +1,4 @@
-# Valorous NOTECARD
+# Bored of Notice NOTECARD
 # ---------------------------------------------------------------
 # HOW TO USE
 #  1. Open this file in Notepad (or any text editor) and change it.
@@ -53,7 +53,7 @@ A cheeky little gnome stepped forward and plonked a tiny red hat on Panda's head
 Soon Panda discovered that each gnome had something to add: one could fix things, one could cook, and another could dance very badly too. By each doing small things together, wonderful things began to happen!
 And if you ever pass a very still garden gnome who says nothing at all, now you know why. He's just being quiet about it.
 Our mission: Help people find each other, share skills and make good things happen.
-Meet the team: Started by Pandagnome, who looks after this page. Questions or worries? hello@mnyplus1.org
+Meet the team: Started by Pandagnome, who looks after this page. Questions or worries? hello@bonjour.io
 We stay independent, and work with others when everyone agrees.
 Our aim is to make as much as possible free for everyone. Where there are charges, we aim to keep them affordable.
 The notice board is run by volunteers. Donations, however small, are welcome but never expected. No pressure, no obligation.
@@ -62,16 +62,16 @@ The notice board is run by volunteers. Donations, however small, are welcome but
 # Short welcome lines. Format:  Name in that language [code]: text
 # Keep English first and keep the others saying the same thing, so helpers can match them.
 # Please have a fluent speaker check each one before launch.
-English [en]: Valorous is a free community noticeboard. To join in or ask a question, email hello@mnyplus1.org.
-中文 [zh]: Valorous 是一个免费的社区公告板。如需参与或咨询，请发送电子邮件至 hello@mnyplus1.org。
-हिन्दी [hi]: Valorous एक मुफ़्त सामुदायिक सूचना-पट है। जुड़ने या कुछ पूछने के लिए hello@mnyplus1.org पर ईमेल करें।
-Español [es]: Valorous es un tablón comunitario gratuito. Para participar o preguntar, escribe a hello@mnyplus1.org.
-Français [fr]: Valorous est un tableau d'affichage communautaire gratuit. Pour participer ou poser une question, écrivez à hello@mnyplus1.org.
-العربية [ar]: Valorous لوحة إعلانات مجتمعية مجانية. للمشاركة أو للاستفسار، راسلونا على hello@mnyplus1.org
-বাংলা [bn]: Valorous একটি বিনামূল্যের কমিউনিটি নোটিশবোর্ড। অংশ নিতে বা কিছু জানতে hello@mnyplus1.org ঠিকানায় ইমেইল করুন।
-Português [pt]: Valorous é um mural comunitário gratuito. Para participar ou perguntar, escreva para hello@mnyplus1.org.
-Русский [ru]: Valorous — бесплатная общественная доска объявлений. Чтобы присоединиться или задать вопрос, напишите на hello@mnyplus1.org.
-اردو [ur]: Valorous ایک مفت کمیونٹی نوٹس بورڈ ہے۔ شامل ہونے یا کچھ پوچھنے کے لیے hello@mnyplus1.org پر ای میل کریں۔
+English [en]: Bored of Notice is a free community noticeboard. To join in or ask a question, email hello@bonjour.io.
+中文 [zh]: Bored of Notice 是一个免费的社区公告板。如需参与或咨询，请发送电子邮件至 hello@bonjour.io。
+हिन्दी [hi]: Bored of Notice एक मुफ़्त सामुदायिक सूचना-पट है। जुड़ने या कुछ पूछने के लिए hello@bonjour.io पर ईमेल करें।
+Español [es]: Bored of Notice es un tablón comunitario gratuito. Para participar o preguntar, escribe a hello@bonjour.io.
+Français [fr]: Bored of Notice est un tableau d'affichage communautaire gratuit. Pour participer ou poser une question, écrivez à hello@bonjour.io.
+العربية [ar]: Bored of Notice لوحة إعلانات مجتمعية مجانية. للمشاركة أو للاستفسار، راسلونا على hello@bonjour.io
+বাংলা [bn]: Bored of Notice একটি বিনামূল্যের কমিউনিটি নোটিশবোর্ড। অংশ নিতে বা কিছু জানতে hello@bonjour.io ঠিকানায় ইমেইল করুন।
+Português [pt]: Bored of Notice é um mural comunitário gratuito. Para participar ou perguntar, escreva para hello@bonjour.io.
+Русский [ru]: Bored of Notice — бесплатная общественная доска объявлений. Чтобы присоединиться или задать вопрос, напишите на hello@bonjour.io.
+اردو [ur]: Bored of Notice ایک مفت کمیونٹی نوٹس بورڈ ہے۔ شامل ہونے یا کچھ پوچھنے کے لیے hello@bonjour.io پر ای میل کریں۔
 
 [FAQ]
 # Question | answer: short reply. Delete the whole [FAQ] section to hide the box.
@@ -82,7 +82,7 @@ Is it free? | answer: The notice board is free to use, with no accounts or adver
 How is the notice board paid for? | answer: It is run by volunteers. Donations, however small, are gratefully received, or you can support a project directly. No pressure, no obligation.
 Is there a simpler view? | answer: Yes. Press More at the top, then Easy mode. It shows one column, stops boxes scrolling inside the page, and removes coloured labels. Press Normal view to go back.
 How do I know an entry is up to date? | answer: Each entry can show when it was last checked. Finished events drop off by themselves, and anything not checked for 90 days is marked "Not checked lately".
-How do I send in a listing? | answer: Email hello@mnyplus1.org with: what, where, when, cost (free or the price), who to ask, and whether people can join. A volunteer checks it and replies within 3 working days. Nothing goes live unchecked.
+How do I send in a listing? | answer: Email hello@bonjour.io with: what, where, when, cost (free or the price), who to ask, and whether people can join. A volunteer checks it and replies within 3 working days. Nothing goes live unchecked.
 What do "Free" and "Paid" mean? | answer: Free means no charge at all. Low cost shows the price, with the date it was last confirmed, because prices change. If a price is wrong, tell us (see Contact us).
 What changed lately? | answer: Example log: 14 Dec: topic filters and WhatsApp sharing added. 7 Dec: works offline for a week. Keep this list short and add a line when something changes.
 Accessibility statement | answer: We tested with Lighthouse, WAVE and axe checks, with the keyboard only, in three colour themes and with larger text. We have not yet tested with real screen readers, and some translations are not checked by fluent speakers. Found a barrier? Tell us (see Contact us).
@@ -109,7 +109,7 @@ Labels | note: (Free) costs nothing. (Paid) shows the amount. (Skill exchange) m
 In an emergency | note: If anyone is in immediate danger, call your local emergency number first, then tell an organiser. Concerns can be raised through Feedback or by email.
 
 [Weekly]
-# Three short items shown as "This week at Valorous". Change them once a week.  Heading | note: text
+# Three short items shown as "This week at Bored of Notice?". Change them once a week.  Heading | note: text
 Something happening | note: Craft and chat afternoon, today at the community hall.
 Someone doing good | note: Thank you to the Tuesday Knitters for the warm hats.
 Something new to join | note: Fix-it mornings start this month. Bring something broken.
@@ -120,7 +120,7 @@ Something new to join | note: Fix-it mornings start this month. Bring something 
 Useful resources | note: Free guides, help lines and local services. | link: https://example.org/resources
 Optional AI support | note: Always a choice, never required. A person is always there to answer. | status: Planned
 Community content | note: Music, media, art and literature shared by the community. | status: Coming soon
-Sponsor & Collaboration | note: Want to help or work with us? Get in touch. | link: mailto:hello@mnyplus1.org
+Sponsor & Collaboration | note: Want to help or work with us? Get in touch. | link: mailto:hello@bonjour.io
 
 [Featured]
 # name | for: what they did | when: date it was featured (weekly)
@@ -189,12 +189,12 @@ Park tree planting day | cost: Volunteering, tools provided | reach: Local | tow
 
 [Contact us]
 # Method | details   (emails and phone numbers become links automatically)
-Email | hello@mnyplus1.org
-Accessibility help | hello@mnyplus1.org
+Email | hello@bonjour.io
+Accessibility help | hello@bonjour.io
 Phone | 01632 960123
 Text | 07700 900123
-Letter | Valorous, Community Hall, High Street
-Social media | Find us as @mnyplus1
+Letter | Bored of Notice, Community Hall, High Street
+Social media | Find us as @bon1
 In person | Sundays at basketball
 
 [Organisers]
